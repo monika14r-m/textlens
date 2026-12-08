@@ -1,6 +1,6 @@
-# TextLens
+# Proofline
 
-TextLens is an open-source document review workspace for students, researchers, and writers. It combines heuristic AI-writing signals, comparison of two supplied texts, document text extraction, and optional AI-assisted editing.
+Proofline is an open-source document review workspace for students, researchers, and writers. It combines heuristic AI-writing signals, comparison of two supplied texts, document text extraction, and optional AI-assisted editing.
 
 > **Important:** AI-writing estimates are unreliable and must not be treated as proof of authorship or misconduct. Text comparison only compares the two texts provided; it does not search the web or private academic databases. AI revision is intended to improve clarity and correctness, not to disguise authorship or defeat detectors.
 
@@ -44,10 +44,10 @@ AI revision requires an API key. Add it to `backend/.env`:
 OPENAI_API_KEY=your_api_key_here
 OPENAI_MODEL=gpt-4o-mini
 OPENAI_BASE_URL=https://api.openai.com/v1
-TEXTLENS_CORS_ORIGINS=http://localhost:3000
+PROOFLINE_CORS_ORIGINS=http://localhost:3000
 ```
 
-Choose a model that is available to your provider/account. Keep real API keys out of Git and never expose them as `NEXT_PUBLIC_*` variables. Document analysis uses your configured TextLens backend; clicking **Revise with AI** additionally sends the selected text to the AI provider configured by the backend.
+Choose a model that is available to your provider/account. Keep real API keys out of Git and never expose them as `NEXT_PUBLIC_*` variables. Document analysis uses your configured Proofline backend; clicking **Revise with AI** additionally sends the selected text to the AI provider configured by the backend.
 
 ### 2. Frontend
 
@@ -78,7 +78,7 @@ FastAPI's interactive API reference is available at `http://localhost:8000/docs`
 - The similarity score is pairwise TF-IDF cosine similarity, not a plagiarism verdict. Exact phrase matches are only a subset of possible overlap.
 - There is no internet-wide originality index, OCR, account system, persistent document history, or cloud file storage in this version.
 - The AI revision endpoint sends source text to the configured model provider. Review that provider's data-use terms before using confidential material.
-- For production, set `TEXTLENS_CORS_ORIGINS` to your exact frontend domain(s), add request rate limiting/authentication as appropriate, and configure provider quotas. Do not deploy with an unrestricted development CORS setting.
+- For production, set `PROOFLINE_CORS_ORIGINS` to your exact frontend domain(s), add request rate limiting/authentication as appropriate, and configure provider quotas. Do not deploy with an unrestricted development CORS setting.
 
 ## License
 
