@@ -1,4 +1,4 @@
-# TextLens Backend
+# Proofline Backend
 
 FastAPI service for document extraction, experimental writing-pattern analysis, pairwise text comparison, and optional AI-assisted revision.
 
@@ -18,7 +18,7 @@ On macOS/Linux, activate with `source .venv/bin/activate` and copy `.env.example
 
 ## Configuration
 
-- `TEXTLENS_CORS_ORIGINS`: comma-separated frontend origins. Use exact production origins.
+- `PROOFLINE_CORS_ORIGINS`: comma-separated frontend origins. Use exact production origins.
 - `OPENAI_API_KEY`: optional; enables `POST /writing/revise`.
 - `OPENAI_MODEL`: optional; defaults to `gpt-4o-mini`.
 - `OPENAI_BASE_URL`: optional OpenAI-compatible API base URL.
