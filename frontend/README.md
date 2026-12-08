@@ -16,5 +16,8 @@ set in `.env.local` (defaults to `http://localhost:8000`).
 
 ## Deploy
 
-Deploy to Vercel and set `NEXT_PUBLIC_API_URL` to your deployed backend URL
-(e.g. on Render).
+1. Import the repository into Vercel and set **Root Directory** to `frontend`.
+2. Set `NEXT_PUBLIC_API_URL` to the deployed Proofline API URL (no trailing slash).
+3. Deploy the API from the root Render Blueprint and allow the exact Vercel origin with `PROOFLINE_CORS_ORIGINS`.
+
+The repository includes `frontend/vercel.json` and a GitHub Actions build check. The build check is not a live deployment; Vercel and Render still need to be connected and configured.
