@@ -26,7 +26,7 @@ load_dotenv(Path(__file__).resolve().parents[1] / ".env")
 
 app = FastAPI(title="Proofline API", version="0.2.0")
 
-_origins = os.getenv("TEXTLENS_CORS_ORIGINS", "http://localhost:3000")
+_origins = os.getenv("PROOFLINE_CORS_ORIGINS", os.getenv("TEXTLENS_CORS_ORIGINS", "http://localhost:3000"))
 _allowed_origins = [origin.strip() for origin in _origins.split(",") if origin.strip()]
 app.add_middleware(
     CORSMiddleware,
