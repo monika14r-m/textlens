@@ -1,6 +1,6 @@
-# TextLens
+# Proofline
 
-TextLens is an open-source document review workspace for students, researchers, and writers. It combines heuristic AI-writing signals, comparison of two supplied texts, document text extraction, and optional AI-assisted editing.
+Proofline is an open-source document review workspace for students, researchers, and writers. It combines heuristic AI-writing signals, comparison of two supplied texts, document text extraction, and optional AI-assisted editing.
 
 > **Important:** AI-writing estimates are unreliable and must not be treated as proof of authorship or misconduct. Text comparison only compares the two texts provided; it does not search the web or private academic databases. AI revision is intended to improve clarity and correctness, not to disguise authorship or defeat detectors.
 
@@ -47,7 +47,7 @@ OPENAI_BASE_URL=https://api.openai.com/v1
 TEXTLENS_CORS_ORIGINS=http://localhost:3000
 ```
 
-Choose a model that is available to your provider/account. Keep real API keys out of Git and never expose them as `NEXT_PUBLIC_*` variables. Document analysis uses your configured TextLens backend; clicking **Revise with AI** additionally sends the selected text to the AI provider configured by the backend.
+Choose a model that is available to your provider/account. Keep real API keys out of Git and never expose them as `NEXT_PUBLIC_*` variables. Document analysis uses your configured Proofline backend; clicking **Revise with AI** additionally sends the selected text to the AI provider configured by the backend.
 
 ### 2. Frontend
 
