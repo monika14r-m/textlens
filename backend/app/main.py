@@ -24,13 +24,13 @@ from app.similarity import compute_similarity, find_overlaps
 
 load_dotenv(Path(__file__).resolve().parents[1] / ".env")
 
-app = FastAPI(title="TextLens API", version="0.2.0")
+app = FastAPI(title="Proofline API", version="0.2.0")
 
-_origins = os.getenv("TEXTLENS_CORS_ORIGINS", "*")
+_origins = os.getenv("TEXTLENS_CORS_ORIGINS", "http://localhost:3000")
 _allowed_origins = [origin.strip() for origin in _origins.split(",") if origin.strip()]
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=_allowed_origins or ["*"],
+    allow_origins=_allowed_origins or ["http://localhost:3000"],
     allow_methods=["GET", "POST", "OPTIONS"],
     allow_headers=["Content-Type", "Authorization"],
 )
@@ -41,7 +41,7 @@ MAX_EXTRACTED_CHARS = 150000
 
 @app.get("/")
 def root():
-    return {"status": "ok", "service": "TextLens API", "version": "0.2.0"}
+    return {"status": "ok", "service": "Proofline API", "version": "0.2.0"}
 
 
 @app.get("/health")
