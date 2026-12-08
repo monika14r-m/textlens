@@ -1,6 +1,6 @@
-# TextLens Frontend
+# Proofline Frontend
 
-Next.js + TypeScript + Tailwind UI for TextLens.
+Next.js + TypeScript + Tailwind UI for Proofline.
 
 ## Setup
 
